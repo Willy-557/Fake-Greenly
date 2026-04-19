@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.containerNavbar {
+    display: flex;
+    max-width: 1700px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.container {
+    display: flex;
+    max-width: 1700px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bgNF {
+    background-color: #F4F3E7;
+}
+
+.bgHome1 {
+    background-color: #e8dcc6;
+}
+
+.bgHome2 {
+    background-color: #e4f0e2;
+}
+
+
+.item {
+    border: 1px solid black;
+    border: none;
+}
+
+.col5 {
+    width: 5%;
+}
+.col10 {
+    width: 10%;
+}
+.col15 {
+    width: 15%;
+}
+.col20 {
+    width: 20%;
+}
+.col25 {
+    width: 25%;
+}
+.col30 {
+    width: 30%;
+}
+.col35 {
+    width: 35%;
+}
+.col40 {
+    width: 40%;
+}
+.col45 {
+    width: 45%;
+}
+.col50 {
+    width: 50%;
+}
+.col55 {
+    width: 55%;
+}
+.col60 {
+    width: 60%;
+}
+.col65 {
+    width: 65%;
+}
+.col70 {
+    width: 70%;
+}
+.col75 {
+    width: 75%;
+}
+.col80 {
+    width: 80%;
+}
+.col85 {
+    width: 85%;
+}
+.col90 {
+    width: 90%;
+}
+.col95 {
+    width: 95%;
+}
+.col100 {
+    width: 100%;
+}
